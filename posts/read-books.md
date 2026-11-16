@@ -10,6 +10,7 @@ cover_image: /images/posts/orange-1.svg
 | Title                                                                                         | Author                                                                       |
 | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | ========== 2026 ==========                                                                    | ================================                                             |
+| 2035: Die Zukunft beginnt heute                                                               | Sven Gabor Janszky                                                           |
 | Kampf der Giganten: Warum China und Russland die globale Vorherrschaft der USA ablehnen       | Daniele Ganser                                                               |
 | How dare you!: Vom Vorteil, eine eigene Meinung zu haben, wenn alle dasselbe denken           | Jan Fleischhauer                                                             |
 | Träume aus Feuer: Der Alchemist von der Pfaueninsel                                           | Florian Illies                                                               |

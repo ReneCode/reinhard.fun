@@ -10,6 +10,7 @@ cover_image: /images/posts/orange-1.svg
 | Title                                                                                         | Author                                                                       |
 | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | ========== 2026 ==========                                                                    | ================================                                             |
+| Diesseits der Mauer: Eine neue Geschichte der DDR 1949-1990                                   | Katja Hoyer                                                                  |
 | Absturz, So retten wir Deutschland                                                            | Daniel Stelter                                                               |
 | 2035: Die Zukunft beginnt heute                                                               | Sven Gabor Janszky                                                           |
 | Kampf der Giganten: Warum China und Russland die globale Vorherrschaft der USA ablehnen       | Daniele Ganser                                                               |
